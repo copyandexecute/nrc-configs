@@ -831,6 +831,26 @@
       "hi": { "title": "यह Forge मौजूदा Java 8 के लिए बहुत पुराना है", "summary": "Forge को 36.2.42 पर अपडेट करें।", "workaround": "आपके मॉड्स की गलती नहीं है, आप सबको फिर से चालू कर सकते हैं।", "message": "36.2.26 से पुराना Forge, Java का एक ऐसा हिस्सा इस्तेमाल करता है जो नए Java 8 वर्ज़न में बदल गया है, इसलिए गेम शुरू नहीं होता। इसमें आपके मॉड्स की गलती नहीं है, आप सबको फिर से चालू कर सकते हैं।", "actionLabels": ["Forge को 36.2.42 पर अपडेट करें"] }
     }
   },
+  "vintage-vehicle-pack-needs-xaeros-world-map": {
+    "mc": ["1.20.1"],
+    "loader": ["forge"],
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["java.lang.NoClassDefFoundError: xaero/map/", "tech.vvp.vvp.client.firecontrol.FireControlScreenTexture"],
+    "actions": ["install_mod:xaeros-world-map"],
+    "texts": {
+      "en": { "title": "Vintage Vehicle Pack needs Xaero's World Map", "summary": "Install Xaero's World Map.", "message": "This version of Vintage Vehicle Pack uses parts of Xaero's World Map but does not ask for it. Without the map the game crashes at the start. You can keep the vehicles.", "actionLabels": ["Install Xaero's World Map"] },
+      "de": { "title": "Vintage Vehicle Pack braucht Xaero's World Map", "summary": "Installiere Xaero's World Map.", "message": "Diese Version von Vintage Vehicle Pack benutzt Teile von Xaero's World Map, fragt aber nicht danach. Ohne die Karte stürzt das Spiel beim Start ab. Die Fahrzeuge kannst du behalten.", "actionLabels": ["Xaero's World Map installieren"] },
+      "pl": { "title": "Vintage Vehicle Pack potrzebuje Xaero's World Map", "summary": "Zainstaluj Xaero's World Map.", "message": "Ta wersja Vintage Vehicle Pack używa części Xaero's World Map, ale o nią nie prosi. Bez mapy gra wyłącza się przy starcie. Możesz zostawić pojazdy.", "actionLabels": ["Zainstaluj Xaero's World Map"] },
+      "fr": { "title": "Vintage Vehicle Pack a besoin de Xaero's World Map", "summary": "Installe Xaero's World Map.", "message": "Cette version de Vintage Vehicle Pack utilise des parties de Xaero's World Map sans le demander. Sans la carte, le jeu plante au démarrage. Tu peux garder les véhicules.", "actionLabels": ["Installer Xaero's World Map"] },
+      "it": { "title": "Vintage Vehicle Pack ha bisogno di Xaero's World Map", "summary": "Installa Xaero's World Map.", "message": "Questa versione di Vintage Vehicle Pack usa parti di Xaero's World Map ma non la richiede. Senza la mappa il gioco va in crash all'avvio. Puoi tenere i veicoli.", "actionLabels": ["Installa Xaero's World Map"] },
+      "tr": { "title": "Vintage Vehicle Pack, Xaero's World Map istiyor", "summary": "Xaero's World Map'i yükle.", "message": "Vintage Vehicle Pack'in bu sürümü Xaero's World Map'in parçalarını kullanıyor ama bunu bildirmiyor. Harita olmadan oyun başlangıçta çöküyor. Araçları tutabilirsin.", "actionLabels": ["Xaero's World Map'i yükle"] },
+      "pt": { "title": "O Vintage Vehicle Pack precisa do Xaero's World Map", "summary": "Instale o Xaero's World Map.", "message": "Esta versão do Vintage Vehicle Pack usa partes do Xaero's World Map, mas não avisa. Sem o mapa, o jogo trava ao iniciar. Você pode manter os veículos.", "actionLabels": ["Instalar Xaero's World Map"] },
+      "es": { "title": "Vintage Vehicle Pack necesita Xaero's World Map", "summary": "Instala Xaero's World Map.", "message": "Esta versión de Vintage Vehicle Pack usa partes de Xaero's World Map pero no lo pide. Sin el mapa, el juego falla al iniciar. Puedes conservar los vehículos.", "actionLabels": ["Instalar Xaero's World Map"] },
+      "ru": { "title": "Vintage Vehicle Pack нужен Xaero's World Map", "summary": "Установи Xaero's World Map.", "message": "Эта версия Vintage Vehicle Pack использует части Xaero's World Map, но не просит его установить. Без карты игра вылетает при запуске. Технику можно оставить.", "actionLabels": ["Установить Xaero's World Map"] },
+      "hi": { "title": "Vintage Vehicle Pack को Xaero's World Map चाहिए", "summary": "Xaero's World Map इंस्टॉल करें।", "message": "Vintage Vehicle Pack का यह वर्ज़न Xaero's World Map के हिस्से इस्तेमाल करता है, पर बताता नहीं। मैप के बिना गेम शुरू होते ही क्रैश हो जाता है। आप गाड़ियाँ रख सकते हैं।", "actionLabels": ["Xaero's World Map इंस्टॉल करें"] }
+    }
+  },
   "vulkan-commands-refused": {
     "mc": [],
     "loader": [],
