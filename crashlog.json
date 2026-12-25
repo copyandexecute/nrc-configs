@@ -706,6 +706,48 @@
       "hi": { "title": "गेम पहले ही बंद हो चुका था, सिर्फ़ Java चल रहा था", "summary": "गेम पहले ही बंद हो चुका था और आपकी दुनिया सेव थी। कुछ भी खराब नहीं हुआ है।", "workaround": "आपको कुछ करने की ज़रूरत नहीं है।", "message": "गेम बंद होने के बाद बैकग्राउंड में कुछ चलता रहा, ज़्यादातर यह कोई मॉड होता है। Minecraft थोड़ी देर बाद उसे बंद कर देता है और एक क्रैश रिपोर्ट लिखता है। आप इसे अनदेखा करके बस गेम फिर से शुरू कर सकते हैं।", "actionLabels": [] }
     }
   },
+  "axiom-needs-newer-fabric-loader": {
+    "mc": ["26.1.2", "26.2", "26.3", "26.4", "26.4.1"],
+    "loader": ["fabric"],
+    "mod": "axiom",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["java.lang.NoClassDefFoundError: com/moulberry/lattice/", "- axiom 6.2.1"],
+    "actions": ["update_loader:fabric:0.20.1"],
+    "texts": {
+      "en": { "title": "Axiom needs a newer Fabric Loader", "summary": "Update Fabric Loader to 0.20.1.", "message": "Axiom brings a library that needs Fabric Loader 0.20 or newer. An older loader leaves it out without a message, and then Axiom crashes at the start. You can keep Axiom.", "actionLabels": ["Update Fabric Loader to 0.20.1"] },
+      "de": { "title": "Axiom braucht einen neueren Fabric Loader", "summary": "Aktualisiere den Fabric Loader auf 0.20.1.", "message": "Axiom bringt eine Bibliothek mit, die Fabric Loader 0.20 oder neuer braucht. Ein älterer Loader lässt sie ohne Meldung weg, und dann stürzt Axiom beim Start ab. Axiom kannst du behalten.", "actionLabels": ["Fabric Loader auf 0.20.1 aktualisieren"] },
+      "pl": { "title": "Axiom wymaga nowszego Fabric Loadera", "summary": "Zaktualizuj Fabric Loader do 0.20.1.", "message": "Axiom zawiera bibliotekę, która wymaga Fabric Loadera 0.20 lub nowszego. Starszy loader pomija ją bez komunikatu i Axiom wyłącza grę przy starcie. Możesz zostawić Axiom.", "actionLabels": ["Zaktualizuj Fabric Loader do 0.20.1"] },
+      "fr": { "title": "Axiom a besoin d'un Fabric Loader plus récent", "summary": "Mets à jour Fabric Loader vers 0.20.1.", "message": "Axiom contient une bibliothèque qui exige Fabric Loader 0.20 ou plus récent. Un loader plus ancien l'ignore sans message, et Axiom plante au démarrage. Tu peux garder Axiom.", "actionLabels": ["Mettre à jour Fabric Loader vers 0.20.1"] },
+      "it": { "title": "Axiom ha bisogno di un Fabric Loader più recente", "summary": "Aggiorna Fabric Loader alla 0.20.1.", "message": "Axiom contiene una libreria che richiede Fabric Loader 0.20 o più recente. Un loader più vecchio la ignora senza avvisare e Axiom va in crash all'avvio. Puoi tenere Axiom.", "actionLabels": ["Aggiorna Fabric Loader alla 0.20.1"] },
+      "tr": { "title": "Axiom daha yeni bir Fabric Loader istiyor", "summary": "Fabric Loader'ı 0.20.1 sürümüne güncelle.", "message": "Axiom, Fabric Loader 0.20 veya daha yenisini isteyen bir kütüphane içeriyor. Eski loader onu haber vermeden atlıyor ve Axiom başlangıçta çöküyor. Axiom'u tutabilirsin.", "actionLabels": ["Fabric Loader'ı 0.20.1'e güncelle"] },
+      "pt": { "title": "O Axiom precisa de um Fabric Loader mais novo", "summary": "Atualize o Fabric Loader para 0.20.1.", "message": "O Axiom traz uma biblioteca que precisa do Fabric Loader 0.20 ou mais novo. Um loader mais antigo a ignora sem avisar, e o Axiom trava ao iniciar. Você pode manter o Axiom.", "actionLabels": ["Atualizar Fabric Loader para 0.20.1"] },
+      "es": { "title": "Axiom necesita un Fabric Loader más nuevo", "summary": "Actualiza Fabric Loader a 0.20.1.", "message": "Axiom incluye una biblioteca que necesita Fabric Loader 0.20 o más nuevo. Un loader más antiguo la omite sin avisar y Axiom falla al iniciar. Puedes conservar Axiom.", "actionLabels": ["Actualizar Fabric Loader a 0.20.1"] },
+      "ru": { "title": "Axiom нужен более новый Fabric Loader", "summary": "Обнови Fabric Loader до 0.20.1.", "message": "В Axiom есть библиотека, которой нужен Fabric Loader 0.20 или новее. Старый загрузчик пропускает её без сообщения, и Axiom вылетает при запуске. Axiom можно оставить.", "actionLabels": ["Обновить Fabric Loader до 0.20.1"] },
+      "hi": { "title": "Axiom को नया Fabric Loader चाहिए", "summary": "Fabric Loader को 0.20.1 पर अपडेट करें।", "message": "Axiom के अंदर एक लाइब्रेरी है जिसे Fabric Loader 0.20 या नया चाहिए। पुराना लोडर उसे बिना बताए छोड़ देता है और Axiom शुरू होते ही क्रैश होता है। आप Axiom रख सकते हैं।", "actionLabels": ["Fabric Loader को 0.20.1 पर अपडेट करें"] }
+    }
+  },
+  "axiom-with-tellus": {
+    "mc": ["26.2"],
+    "loader": ["fabric"],
+    "mod": "axiom",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["FaultyImplementationError: BlockPos representation changed!", "- tellus "],
+    "actions": ["disable_mod:axiom"],
+    "texts": {
+      "en": { "title": "Axiom and Tellus do not work together", "summary": "Switch off Axiom.", "workaround": "Want to keep Axiom? Then switch off Tellus instead, but not if you play worlds made with Tellus.", "message": "Tellus changes how the game stores block positions so that its worlds can be higher. Axiom does not support that and stops the start.", "actionLabels": ["Disable Axiom"] },
+      "de": { "title": "Axiom und Tellus laufen nicht zusammen", "summary": "Axiom deaktivieren.", "workaround": "Willst du Axiom behalten? Dann schalte stattdessen Tellus aus, aber nicht, wenn du Welten spielst, die mit Tellus erstellt wurden.", "message": "Tellus ändert, wie das Spiel Blockpositionen speichert, damit seine Welten höher sein können. Axiom unterstützt das nicht und bricht den Start ab.", "actionLabels": ["Axiom deaktivieren"] },
+      "pl": { "title": "Axiom i Tellus nie działają razem", "summary": "Wyłącz Axiom.", "workaround": "Chcesz zostawić Axiom? Wyłącz zamiast niego Tellus, ale nie wtedy, gdy grasz w światach stworzonych z Tellusem.", "message": "Tellus zmienia sposób zapisu pozycji bloków, żeby jego światy mogły być wyższe. Axiom tego nie obsługuje i przerywa start.", "actionLabels": ["Wyłącz Axiom"] },
+      "fr": { "title": "Axiom et Tellus ne fonctionnent pas ensemble", "summary": "Désactiver Axiom.", "workaround": "Tu veux garder Axiom ? Désactive plutôt Tellus, mais pas si tu joues dans des mondes créés avec Tellus.", "message": "Tellus change la façon dont le jeu enregistre la position des blocs pour permettre des mondes plus hauts. Axiom ne le prend pas en charge et arrête le démarrage.", "actionLabels": ["Désactiver Axiom"] },
+      "it": { "title": "Axiom e Tellus non funzionano insieme", "summary": "Disattiva Axiom.", "workaround": "Vuoi tenere Axiom? Allora disattiva Tellus, ma non se giochi in mondi creati con Tellus.", "message": "Tellus cambia il modo in cui il gioco salva le posizioni dei blocchi, così i suoi mondi possono essere più alti. Axiom non lo supporta e blocca l'avvio.", "actionLabels": ["Disattiva Axiom"] },
+      "tr": { "title": "Axiom ve Tellus birlikte çalışmıyor", "summary": "Axiom'u devre dışı bırak.", "workaround": "Axiom'u tutmak mı istiyorsun? O zaman onun yerine Tellus'u kapat, ama Tellus ile oluşturulmuş dünyalarda oynuyorsan kapatma.", "message": "Tellus, dünyaları daha yüksek olabilsin diye oyunun blok konumlarını kaydetme şeklini değiştiriyor. Axiom bunu desteklemiyor ve başlangıcı durduruyor.", "actionLabels": ["Axiom'u devre dışı bırak"] },
+      "pt": { "title": "Axiom e Tellus não funcionam juntos", "summary": "Desativar Axiom.", "workaround": "Quer manter o Axiom? Então desative o Tellus, mas não se você joga em mundos criados com o Tellus.", "message": "O Tellus muda como o jogo guarda as posições dos blocos para que os mundos possam ser mais altos. O Axiom não suporta isso e interrompe o início.", "actionLabels": ["Desativar Axiom"] },
+      "es": { "title": "Axiom y Tellus no funcionan juntos", "summary": "Desactivar Axiom.", "workaround": "¿Quieres conservar Axiom? Entonces desactiva Tellus, pero no si juegas en mundos creados con Tellus.", "message": "Tellus cambia cómo el juego guarda las posiciones de los bloques para que sus mundos puedan ser más altos. Axiom no lo admite y detiene el inicio.", "actionLabels": ["Desactivar Axiom"] },
+      "ru": { "title": "Axiom и Tellus не работают вместе", "summary": "Отключить Axiom.", "workaround": "Хочешь оставить Axiom? Тогда отключи Tellus, но не если играешь в мирах, созданных с Tellus.", "message": "Tellus меняет то, как игра хранит позиции блоков, чтобы его миры могли быть выше. Axiom это не поддерживает и прерывает запуск.", "actionLabels": ["Отключить Axiom"] },
+      "hi": { "title": "Axiom और Tellus साथ में नहीं चलते", "summary": "Axiom बंद करें।", "workaround": "Axiom रखना चाहते हैं? तो उसकी जगह Tellus बंद करें, लेकिन तब नहीं जब आप Tellus से बनी दुनिया में खेलते हैं।", "message": "Tellus बदल देता है कि गेम ब्लॉक की पोज़िशन कैसे सेव करता है, ताकि उसकी दुनियाएँ ज़्यादा ऊँची हो सकें। Axiom इसे सपोर्ट नहीं करता और स्टार्ट रोक देता है।", "actionLabels": ["Axiom बंद करें"] }
+    }
+  },
   "vulkan-commands-refused": {
     "mc": [],
     "loader": [],
