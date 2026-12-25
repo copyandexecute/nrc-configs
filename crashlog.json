@@ -1098,6 +1098,27 @@
       "hi": { "title": "Cursors Extended अपनी सेटिंग नहीं पढ़ पा रहा", "workaround": "Cursors Extended की सेटिंग फ़ाइल खाली है, इसलिए गेम हर बार शुरू होते ही क्रैश होता है। प्रोफ़ाइल फ़ोल्डर खोलें, \"config\" में जाएँ और \"cursors_extended.json\" फ़ाइल हटाएँ। मॉड अगली बार शुरू होने पर नई बना देगा। या Cursors Extended बंद करें।", "actionLabels": ["Cursors Extended बंद करें"] }
     }
   },
+  "subtle-effects-splash-with-shaders": {
+    "mc": ["26.4", "26.4.1"],
+    "loader": ["fabric"],
+    "mod": "subtle_effects",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["Source format is missing element mc_Entity RG16_UINT offset:28", "- subtle_effects 1.15.3"],
+    "actions": ["disable_mod:subtle_effects"],
+    "texts": {
+      "en": { "title": "Subtle Effects crashes with shaders when something falls into water", "summary": "Switch off Subtle Effects, or only its water splashes.", "workaround": "Want to keep the mod? Start the game, open Mod Menu → Subtle Effects → Entities → Splashes, turn off \"Splash Effects\" and keep away from water until then.", "actionLabels": ["Disable Subtle Effects"] },
+      "de": { "title": "Subtle Effects stürzt mit Shadern ab, wenn etwas ins Wasser fällt", "summary": "Schalte Subtle Effects aus oder nur seine Wasserspritzer.", "workaround": "Willst du die Mod behalten? Starte das Spiel, öffne Mod Menu → Subtle Effects → Entities → Splashes, schalte „Splash Effects“ aus und bleib bis dahin vom Wasser weg.", "actionLabels": ["Subtle Effects ausschalten"] },
+      "pl": { "title": "Subtle Effects wyłącza grę z shaderami, gdy coś wpada do wody", "summary": "Wyłącz Subtle Effects albo tylko jego rozbryzgi wody.", "workaround": "Chcesz zostawić moda? Uruchom grę, otwórz Mod Menu → Subtle Effects → Entities → Splashes, wyłącz „Splash Effects” i do tego czasu trzymaj się z dala od wody.", "actionLabels": ["Wyłącz Subtle Effects"] },
+      "fr": { "title": "Subtle Effects plante avec les shaders quand quelque chose tombe dans l'eau", "summary": "Désactive Subtle Effects, ou seulement ses éclaboussures.", "workaround": "Tu veux garder le mod ? Lance le jeu, ouvre Mod Menu → Subtle Effects → Entities → Splashes, désactive « Splash Effects » et reste loin de l'eau d'ici là.", "actionLabels": ["Désactiver Subtle Effects"] },
+      "it": { "title": "Subtle Effects va in crash con gli shader quando qualcosa cade in acqua", "summary": "Disattiva Subtle Effects, o solo i suoi schizzi d'acqua.", "workaround": "Vuoi tenere la mod? Avvia il gioco, apri Mod Menu → Subtle Effects → Entities → Splashes, disattiva \"Splash Effects\" e fino ad allora stai lontano dall'acqua.", "actionLabels": ["Disattiva Subtle Effects"] },
+      "tr": { "title": "Subtle Effects, gölgelendiriciler açıkken suya bir şey düşünce çöküyor", "summary": "Subtle Effects'i ya da yalnızca su sıçramalarını kapat.", "workaround": "Modu tutmak mı istiyorsun? Oyunu başlat, Mod Menu → Subtle Effects → Entities → Splashes yolunu aç, \"Splash Effects\" seçeneğini kapat ve o zamana kadar sudan uzak dur.", "actionLabels": ["Subtle Effects'i kapat"] },
+      "pt": { "title": "Subtle Effects trava com shaders quando algo cai na água", "summary": "Desative o Subtle Effects, ou só os respingos de água dele.", "workaround": "Quer manter o mod? Inicie o jogo, abra Mod Menu → Subtle Effects → Entities → Splashes, desligue \"Splash Effects\" e fique longe da água até lá.", "actionLabels": ["Desativar Subtle Effects"] },
+      "es": { "title": "Subtle Effects falla con shaders cuando algo cae al agua", "summary": "Desactiva Subtle Effects, o solo sus salpicaduras de agua.", "workaround": "¿Quieres conservar el mod? Inicia el juego, abre Mod Menu → Subtle Effects → Entities → Splashes, desactiva \"Splash Effects\" y aléjate del agua hasta entonces.", "actionLabels": ["Desactivar Subtle Effects"] },
+      "ru": { "title": "Subtle Effects вылетает с шейдерами, когда что-то падает в воду", "summary": "Отключи Subtle Effects или только его брызги воды.", "workaround": "Хочешь оставить мод? Запусти игру, открой Mod Menu → Subtle Effects → Entities → Splashes, выключи «Splash Effects» и до этого держись подальше от воды.", "actionLabels": ["Отключить Subtle Effects"] },
+      "hi": { "title": "शेडर के साथ पानी में कुछ गिरते ही Subtle Effects क्रैश होता है", "summary": "Subtle Effects बंद करें, या सिर्फ़ उसके पानी के छींटे।", "workaround": "मॉड रखना चाहते हैं? गेम शुरू करें, Mod Menu → Subtle Effects → Entities → Splashes खोलें, \"Splash Effects\" बंद करें और तब तक पानी से दूर रहें।", "actionLabels": ["Subtle Effects बंद करें"] }
+    }
+  },
   "decocraft-boat-with-vulkan": {
     "mc": ["26.4.1"],
     "loader": ["fabric"],
