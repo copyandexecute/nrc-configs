@@ -706,6 +706,26 @@
       "hi": { "title": "गेम पहले ही बंद हो चुका था, सिर्फ़ Java चल रहा था", "summary": "गेम पहले ही बंद हो चुका था और आपकी दुनिया सेव थी। कुछ भी खराब नहीं हुआ है।", "workaround": "आपको कुछ करने की ज़रूरत नहीं है।", "message": "गेम बंद होने के बाद बैकग्राउंड में कुछ चलता रहा, ज़्यादातर यह कोई मॉड होता है। Minecraft थोड़ी देर बाद उसे बंद कर देता है और एक क्रैश रिपोर्ट लिखता है। आप इसे अनदेखा करके बस गेम फिर से शुरू कर सकते हैं।", "actionLabels": [] }
     }
   },
+  "vulkan-commands-refused": {
+    "mc": [],
+    "loader": [],
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["VK_ERROR_UNKNOWN: Failed to end VkCommandBuffer"],
+    "actions": [],
+    "texts": {
+      "en": { "title": "Crash — the graphics driver refused a drawing command (Vulkan)", "summary": "Set Graphics API to OpenGL in Video Settings.", "workaround": "Video Settings → Graphics API → OpenGL, restart the game.", "message": "The game was using Vulkan and your graphics driver refused what it should draw. The log does not show which part of the game or which mod caused it. This error cannot happen with OpenGL." },
+      "de": { "title": "Absturz — der Grafiktreiber hat einen Zeichenbefehl abgelehnt (Vulkan)", "summary": "Stell in den Grafikeinstellungen die Grafik-API auf OpenGL.", "workaround": "Grafikeinstellungen → Grafik-API → OpenGL, Spiel neu starten.", "message": "Das Spiel hat Vulkan benutzt und dein Grafiktreiber hat abgelehnt, was er zeichnen sollte. Welcher Teil des Spiels oder welche Mod das ausgelöst hat, steht nicht im Log. Mit OpenGL kann dieser Fehler nicht auftreten." },
+      "pl": { "title": "Crash — sterownik graficzny odrzucił polecenie rysowania (Vulkan)", "summary": "W ustawieniach grafiki ustaw API grafiki na OpenGL.", "workaround": "Ustawienia grafiki → API grafiki → OpenGL, uruchom grę ponownie.", "message": "Gra używała Vulkana, a sterownik graficzny odrzucił to, co miał narysować. Log nie pokazuje, która część gry lub który mod to wywołał. Z OpenGL ten błąd nie może wystąpić." },
+      "fr": { "title": "Crash — le pilote graphique a refusé une commande de dessin (Vulkan)", "summary": "Dans les paramètres vidéo, mets l'API graphique sur OpenGL.", "workaround": "Paramètres vidéo → API graphique → OpenGL, redémarre le jeu.", "message": "Le jeu utilisait Vulkan et ton pilote graphique a refusé ce qu'il devait dessiner. Le log ne montre pas quelle partie du jeu ou quel mod en est la cause. Cette erreur ne peut pas se produire avec OpenGL." },
+      "it": { "title": "Crash — il driver video ha rifiutato un comando di disegno (Vulkan)", "summary": "Nelle impostazioni video imposta l'API grafica su OpenGL.", "workaround": "Impostazioni video → API grafica → OpenGL, riavvia il gioco.", "message": "Il gioco usava Vulkan e il driver video ha rifiutato ciò che doveva disegnare. Il log non mostra quale parte del gioco o quale mod l'ha causato. Con OpenGL questo errore non può verificarsi." },
+      "tr": { "title": "Çökme — ekran kartı sürücüsü bir çizim komutunu reddetti (Vulkan)", "summary": "Görüntü ayarlarında Grafik API'sini OpenGL yap.", "workaround": "Görüntü ayarları → Grafik API → OpenGL, oyunu yeniden başlat.", "message": "Oyun Vulkan kullanıyordu ve ekran kartı sürücün çizmesi gerekeni reddetti. Log, buna oyunun hangi bölümünün veya hangi modun neden olduğunu göstermiyor. Bu hata OpenGL ile oluşamaz." },
+      "pt": { "title": "Crash — o driver de vídeo recusou um comando de desenho (Vulkan)", "summary": "Nas configurações de vídeo, mude a API gráfica para OpenGL.", "workaround": "Configurações de vídeo → API gráfica → OpenGL, reinicie o jogo.", "message": "O jogo usava Vulkan e o driver de vídeo recusou o que devia desenhar. O log não mostra qual parte do jogo ou qual mod causou isso. Esse erro não pode acontecer com OpenGL." },
+      "es": { "title": "Crash — el driver gráfico rechazó un comando de dibujo (Vulkan)", "summary": "En los ajustes de video pon la API gráfica en OpenGL.", "workaround": "Ajustes de video → API gráfica → OpenGL, reinicia el juego.", "message": "El juego usaba Vulkan y tu driver gráfico rechazó lo que debía dibujar. El log no muestra qué parte del juego o qué mod lo causó. Este error no puede ocurrir con OpenGL." },
+      "ru": { "title": "Краш — драйвер видеокарты отклонил команду рисования (Vulkan)", "summary": "В настройках графики выберите графический API OpenGL.", "workaround": "Настройки графики → Графический API → OpenGL, перезапустите игру.", "message": "Игра работала на Vulkan, и драйвер видеокарты отклонил то, что должен был нарисовать. По логу не видно, какая часть игры или какой мод это вызвал. С OpenGL такой ошибки быть не может." },
+      "hi": { "title": "क्रैश — ग्राफ़िक्स ड्राइवर ने ड्रॉ करने का एक कमांड ठुकरा दिया (Vulkan)", "summary": "वीडियो सेटिंग्स में Graphics API को OpenGL पर रखें।", "workaround": "वीडियो सेटिंग्स → Graphics API → OpenGL, गेम रीस्टार्ट करें।", "message": "गेम Vulkan इस्तेमाल कर रहा था और आपके ग्राफ़िक्स ड्राइवर ने वह ड्रॉ करने से मना कर दिया जो उसे करना था। लॉग में नहीं दिखता कि गेम के किस हिस्से या किस मॉड से यह हुआ। OpenGL के साथ यह एरर नहीं आ सकता।" }
+    }
+  },
   "vulkan-device-lost": {
     "mc": [],
     "loader": [],
