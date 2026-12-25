@@ -811,6 +811,26 @@
       "hi": { "title": "यह Steam 'n' Rails पुराने Create के लिए बना है", "summary": "Steam 'n' Rails को 1.7.4 पर अपडेट करें।", "workaround": "वह वर्ज़न लें जिसके नाम में \"beta\" नहीं है। \"beta\" वाली फ़ाइलें Create 0.5.1 के लिए हैं।", "message": "आपका Create वर्ज़न 6 है, लेकिन यह Steam 'n' Rails Create 0.5.1 के लिए बना है, इसलिए गेम शुरू होते ही क्रैश हो जाता है। आप दोनों मॉड रख सकते हैं।", "actionLabels": ["Steam 'n' Rails को 1.7.4 पर अपडेट करें"] }
     }
   },
+  "forge-1.16.5-too-old-for-java-8": {
+    "mc": ["1.16.5"],
+    "loader": ["forge"],
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["NoSuchMethodError: sun.security.util.ManifestEntryVerifier.<init>(Ljava/util/jar/Manifest;)V"],
+    "actions": ["update_loader:Forge:36.2.42"],
+    "texts": {
+      "en": { "title": "This Forge is too old for the current Java 8", "summary": "Update Forge to 36.2.42.", "workaround": "Your mods are not the cause, you can switch them all back on.", "message": "Forge before 36.2.26 uses a part of Java that newer Java 8 versions changed, so the game cannot start. It is not one of your mods, you can switch them all on again.", "actionLabels": ["Update Forge to 36.2.42"] },
+      "de": { "title": "Dieses Forge ist zu alt für das aktuelle Java 8", "summary": "Aktualisiere Forge auf 36.2.42.", "workaround": "Deine Mods sind nicht schuld, du kannst alle wieder einschalten.", "message": "Forge vor 36.2.26 benutzt einen Teil von Java, der in neueren Java-8-Versionen geändert wurde, deshalb startet das Spiel nicht. An deinen Mods liegt es nicht, du kannst alle wieder einschalten.", "actionLabels": ["Forge auf 36.2.42 aktualisieren"] },
+      "pl": { "title": "Ten Forge jest za stary dla obecnej Javy 8", "summary": "Zaktualizuj Forge do 36.2.42.", "workaround": "Mody nie są winne, możesz włączyć wszystkie z powrotem.", "message": "Forge przed 36.2.26 używa części Javy, którą zmieniono w nowszych wersjach Javy 8, więc gra się nie uruchamia. To nie wina modów, możesz włączyć wszystkie z powrotem.", "actionLabels": ["Zaktualizuj Forge do 36.2.42"] },
+      "fr": { "title": "Ce Forge est trop ancien pour le Java 8 actuel", "summary": "Mets à jour Forge vers 36.2.42.", "workaround": "Tes mods n'y sont pour rien, tu peux tous les réactiver.", "message": "Forge avant 36.2.26 utilise une partie de Java modifiée dans les versions récentes de Java 8, donc le jeu ne démarre pas. Tes mods n'y sont pour rien, tu peux tous les réactiver.", "actionLabels": ["Mettre à jour Forge vers 36.2.42"] },
+      "it": { "title": "Questo Forge è troppo vecchio per l'attuale Java 8", "summary": "Aggiorna Forge alla 36.2.42.", "workaround": "Le tue mod non c'entrano, puoi riattivarle tutte.", "message": "Forge prima della 36.2.26 usa una parte di Java cambiata nelle versioni recenti di Java 8, quindi il gioco non si avvia. Le tue mod non c'entrano, puoi riattivarle tutte.", "actionLabels": ["Aggiorna Forge alla 36.2.42"] },
+      "tr": { "title": "Bu Forge güncel Java 8 için çok eski", "summary": "Forge'u 36.2.42 sürümüne güncelle.", "workaround": "Sorun modlarında değil, hepsini yeniden açabilirsin.", "message": "36.2.26'dan eski Forge, yeni Java 8 sürümlerinde değişen bir Java parçasını kullanıyor, bu yüzden oyun başlamıyor. Sorun modlarında değil, hepsini yeniden açabilirsin.", "actionLabels": ["Forge'u 36.2.42'ye güncelle"] },
+      "pt": { "title": "Este Forge é antigo demais para o Java 8 atual", "summary": "Atualize o Forge para 36.2.42.", "workaround": "A culpa não é dos seus mods, você pode ativar todos de novo.", "message": "O Forge anterior ao 36.2.26 usa uma parte do Java que mudou nas versões novas do Java 8, então o jogo não inicia. Não é culpa dos seus mods, você pode ativar todos de novo.", "actionLabels": ["Atualizar Forge para 36.2.42"] },
+      "es": { "title": "Este Forge es demasiado antiguo para el Java 8 actual", "summary": "Actualiza Forge a 36.2.42.", "workaround": "Tus mods no tienen la culpa, puedes volver a activarlos todos.", "message": "Forge anterior a 36.2.26 usa una parte de Java que cambió en las versiones nuevas de Java 8, así que el juego no inicia. No es culpa de tus mods, puedes volver a activarlos todos.", "actionLabels": ["Actualizar Forge a 36.2.42"] },
+      "ru": { "title": "Этот Forge слишком старый для нынешней Java 8", "summary": "Обнови Forge до 36.2.42.", "workaround": "Моды не виноваты, их все можно включить обратно.", "message": "Forge до 36.2.26 использует часть Java, которую изменили в новых версиях Java 8, поэтому игра не запускается. Моды не виноваты, их все можно включить обратно.", "actionLabels": ["Обновить Forge до 36.2.42"] },
+      "hi": { "title": "यह Forge मौजूदा Java 8 के लिए बहुत पुराना है", "summary": "Forge को 36.2.42 पर अपडेट करें।", "workaround": "आपके मॉड्स की गलती नहीं है, आप सबको फिर से चालू कर सकते हैं।", "message": "36.2.26 से पुराना Forge, Java का एक ऐसा हिस्सा इस्तेमाल करता है जो नए Java 8 वर्ज़न में बदल गया है, इसलिए गेम शुरू नहीं होता। इसमें आपके मॉड्स की गलती नहीं है, आप सबको फिर से चालू कर सकते हैं।", "actionLabels": ["Forge को 36.2.42 पर अपडेट करें"] }
+    }
+  },
   "vulkan-commands-refused": {
     "mc": [],
     "loader": [],
