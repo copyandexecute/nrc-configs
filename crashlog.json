@@ -1304,5 +1304,25 @@
       "ru": { "title": "Decocraft вылетает с Vulkan, когда видна лодка", "workaround": "Прежде чем открыть мир, зайди в главном меню в Настройки → Настройки графики → Графический API, выбери «OpenGL» и перезапусти игру. Не отключай Decocraft, иначе его блоки исчезнут из твоего мира.", "message": "В Decocraft 4.0.6 есть ошибка с графикой Vulkan: игра вылетает, как только видна лодка." },
       "hi": { "title": "नाव दिखते ही Decocraft Vulkan के साथ क्रैश होता है", "workaround": "दुनिया खोलने से पहले मुख्य मेनू में विकल्प → वीडियो सेटिंग → Graphics API में जाएँ, \"Prefer OpenGL\" चुनें और गेम फिर से शुरू करें। Decocraft बंद न करें, वरना उसके ब्लॉक आपकी दुनिया से गायब हो जाएँगे।", "message": "Decocraft 4.0.6 में Vulkan ग्राफ़िक्स के साथ एक गड़बड़ी है: नाव दिखते ही गेम क्रैश हो जाता है।" }
     }
+  },
+  "forge-1.18-own-forgeloader": {
+    "mc": ["1.18", "1.18.1"],
+    "loader": ["forge"],
+    "status": "investigating",
+    "severity": "crash",
+    "signatures": ["Unable to load gg.norisk.forgeloader.forge.ForgeModLoader", "moddiscovery/AbstractJarFileModLocator"],
+    "actions": [],
+    "texts": {
+      "en": { "title": "Forge 1.18 and 1.18.1 do not start with our launcher", "message": "The part of our launcher that hands your mods to Forge does not fit Forge 1.18 and 1.18.1. The game stops before a single mod is loaded, even in an empty profile. This is our bug and we are working on a fix. Your mods are not the cause, you do not have to switch off or remove any." },
+      "de": { "title": "Forge 1.18 und 1.18.1 starten mit unserem Launcher nicht", "message": "Der Teil unseres Launchers, der deine Mods an Forge übergibt, passt nicht zu Forge 1.18 und 1.18.1. Das Spiel bricht ab, bevor auch nur eine Mod geladen ist, sogar in einem leeren Profil. Das ist unser Fehler und wir arbeiten an einer Lösung. Deine Mods sind nicht schuld, du musst keine ausschalten oder entfernen." },
+      "pl": { "title": "Forge 1.18 i 1.18.1 nie uruchamiają się z naszym launcherem", "message": "Część naszego launchera, która przekazuje twoje mody do Forge, nie pasuje do Forge 1.18 i 1.18.1. Gra zatrzymuje się, zanim załaduje się choć jeden mod, nawet w pustym profilu. To nasz błąd i pracujemy nad poprawką. To nie wina twoich modów, nie musisz żadnego wyłączać ani usuwać." },
+      "fr": { "title": "Forge 1.18 et 1.18.1 ne démarrent pas avec notre launcher", "message": "La partie de notre launcher qui transmet tes mods à Forge ne convient pas à Forge 1.18 et 1.18.1. Le jeu s'arrête avant de charger le moindre mod, même dans un profil vide. C'est notre bug et nous travaillons sur un correctif. Tes mods n'y sont pour rien, tu n'as pas besoin d'en désactiver ou d'en retirer." },
+      "it": { "title": "Forge 1.18 e 1.18.1 non si avviano con il nostro launcher", "message": "La parte del nostro launcher che passa le tue mod a Forge non è adatta a Forge 1.18 e 1.18.1. Il gioco si ferma prima di caricare anche una sola mod, persino in un profilo vuoto. È un nostro bug e stiamo lavorando a una correzione. Le tue mod non c'entrano, non devi disattivarne o rimuoverne nessuna." },
+      "tr": { "title": "Forge 1.18 ve 1.18.1 launcher'ımızla başlamıyor", "message": "Launcher'ımızın modlarını Forge'a aktaran parçası Forge 1.18 ve 1.18.1 ile uyumlu değil. Oyun, boş bir profilde bile, tek bir mod yüklenmeden duruyor. Bu bizim hatamız ve bir düzeltme üzerinde çalışıyoruz. Sorun modlarında değil, hiçbirini kapatman veya kaldırman gerekmez." },
+      "pt": { "title": "O Forge 1.18 e 1.18.1 não inicia com o nosso launcher", "message": "A parte do nosso launcher que entrega seus mods ao Forge não serve para o Forge 1.18 e 1.18.1. O jogo para antes de carregar um único mod, até em um perfil vazio. É um bug nosso e estamos trabalhando em uma correção. Seus mods não são a causa, você não precisa desativar nem remover nenhum." },
+      "es": { "title": "Forge 1.18 y 1.18.1 no arrancan con nuestro launcher", "message": "La parte de nuestro launcher que pasa tus mods a Forge no encaja con Forge 1.18 y 1.18.1. El juego se detiene antes de cargar un solo mod, incluso en un perfil vacío. Es un error nuestro y estamos trabajando en una solución. Tus mods no son la causa, no tienes que desactivar ni quitar ninguno." },
+      "ru": { "title": "Forge 1.18 и 1.18.1 не запускаются с нашим лаунчером", "message": "Часть нашего лаунчера, которая передаёт твои моды в Forge, не подходит к Forge 1.18 и 1.18.1. Игра останавливается ещё до загрузки первого мода, даже в пустом профиле. Это наша ошибка, и мы работаем над исправлением. Твои моды ни при чём, отключать или удалять их не нужно." },
+      "hi": { "title": "Forge 1.18 और 1.18.1 हमारे लॉन्चर से शुरू नहीं होते", "message": "हमारे लॉन्चर का जो हिस्सा आपके मॉड्स Forge को देता है, वह Forge 1.18 और 1.18.1 के साथ काम नहीं करता। गेम एक भी मॉड लोड होने से पहले रुक जाता है, खाली प्रोफ़ाइल में भी। यह हमारी गड़बड़ी है और हम इसे ठीक कर रहे हैं। आपके मॉड्स इसकी वजह नहीं हैं, किसी को बंद करने या हटाने की ज़रूरत नहीं है।" }
+    }
   }
 }
