@@ -748,6 +748,27 @@
       "hi": { "title": "Axiom और Tellus साथ में नहीं चलते", "summary": "Axiom बंद करें।", "workaround": "Axiom रखना चाहते हैं? तो उसकी जगह Tellus बंद करें, लेकिन तब नहीं जब आप Tellus से बनी दुनिया में खेलते हैं।", "message": "Tellus बदल देता है कि गेम ब्लॉक की पोज़िशन कैसे सेव करता है, ताकि उसकी दुनियाएँ ज़्यादा ऊँची हो सकें। Axiom इसे सपोर्ट नहीं करता और स्टार्ट रोक देता है।", "actionLabels": ["Axiom बंद करें"] }
     }
   },
+  "helium-needs-mod-menu": {
+    "mc": ["1.21.11", "26.1.2"],
+    "loader": ["fabric"],
+    "mod": "helium",
+    "status": "solved",
+    "severity": "crash",
+    "signatures": ["java.lang.NoClassDefFoundError: com/terraformersmc/modmenu/api/ModMenuApi", "HeliumModConfigBridge.collectConfigFactories"],
+    "actions": ["install_mod:modmenu"],
+    "texts": {
+      "en": { "title": "Helium needs Mod Menu for its settings", "summary": "Install Mod Menu.", "message": "Helium's settings list the options of your other mods. That needs Mod Menu, which is not installed, so the game crashes when you open them. You can keep Helium.", "actionLabels": ["Install Mod Menu"] },
+      "de": { "title": "Helium braucht Mod Menu für seine Einstellungen", "summary": "Installiere Mod Menu.", "message": "Die Einstellungen von Helium zeigen auch die Optionen deiner anderen Mods. Dafür braucht es Mod Menu, das nicht installiert ist, deshalb stürzt das Spiel beim Öffnen ab. Helium kannst du behalten.", "actionLabels": ["Mod Menu installieren"] },
+      "pl": { "title": "Helium potrzebuje Mod Menu do swoich ustawień", "summary": "Zainstaluj Mod Menu.", "message": "Ustawienia Helium pokazują też opcje innych modów. Do tego potrzebny jest Mod Menu, którego nie masz, więc gra wyłącza się przy ich otwarciu. Możesz zostawić Helium.", "actionLabels": ["Zainstaluj Mod Menu"] },
+      "fr": { "title": "Helium a besoin de Mod Menu pour ses paramètres", "summary": "Installe Mod Menu.", "message": "Les paramètres de Helium affichent aussi les options de tes autres mods. Il faut pour cela Mod Menu, qui n'est pas installé, donc le jeu plante quand tu les ouvres. Tu peux garder Helium.", "actionLabels": ["Installer Mod Menu"] },
+      "it": { "title": "Helium ha bisogno di Mod Menu per le sue impostazioni", "summary": "Installa Mod Menu.", "message": "Le impostazioni di Helium mostrano anche le opzioni delle altre mod. Per questo serve Mod Menu, che non è installato, quindi il gioco va in crash quando le apri. Puoi tenere Helium.", "actionLabels": ["Installa Mod Menu"] },
+      "tr": { "title": "Helium ayarları için Mod Menu istiyor", "summary": "Mod Menu'yü yükle.", "message": "Helium'un ayarları diğer modlarının seçeneklerini de gösteriyor. Bunun için Mod Menu gerekiyor ama yüklü değil, bu yüzden ayarları açınca oyun çöküyor. Helium'u tutabilirsin.", "actionLabels": ["Mod Menu'yü yükle"] },
+      "pt": { "title": "O Helium precisa do Mod Menu para as configurações", "summary": "Instale o Mod Menu.", "message": "As configurações do Helium também mostram as opções dos seus outros mods. Para isso é preciso o Mod Menu, que não está instalado, então o jogo trava ao abri-las. Você pode manter o Helium.", "actionLabels": ["Instalar Mod Menu"] },
+      "es": { "title": "Helium necesita Mod Menu para sus ajustes", "summary": "Instala Mod Menu.", "message": "Los ajustes de Helium también muestran las opciones de tus otros mods. Para eso hace falta Mod Menu, que no está instalado, así que el juego falla al abrirlos. Puedes conservar Helium.", "actionLabels": ["Instalar Mod Menu"] },
+      "ru": { "title": "Helium нужен Mod Menu для настроек", "summary": "Установи Mod Menu.", "message": "Настройки Helium показывают и параметры других модов. Для этого нужен Mod Menu, а он не установлен, поэтому игра вылетает при их открытии. Helium можно оставить.", "actionLabels": ["Установить Mod Menu"] },
+      "hi": { "title": "Helium की सेटिंग्स के लिए Mod Menu चाहिए", "summary": "Mod Menu इंस्टॉल करें।", "message": "Helium की सेटिंग्स आपके बाकी मॉड्स के विकल्प भी दिखाती हैं। इसके लिए Mod Menu चाहिए, जो इंस्टॉल नहीं है, इसलिए सेटिंग्स खोलते ही गेम क्रैश होता है। आप Helium रख सकते हैं।", "actionLabels": ["Mod Menu इंस्टॉल करें"] }
+    }
+  },
   "vulkan-commands-refused": {
     "mc": [],
     "loader": [],
