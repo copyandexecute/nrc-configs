@@ -3068,6 +3068,7 @@
   "nrc.multiinstance.join": "Bli med som %s",
   "nrc.multiinstance.joining": "Kobler til %s",
   "nrc.multiinstance.joined": "Tilkoblet",
+  "nrc.multiinstance.switch_hint": "Trykk %s for å bytte, hold og rull for å velge",
   "nrc.multiinstance.join_failed": "Kunne ikke koble til",
   "nrc.multiinstance.disconnected": "%s ble koblet fra"
 }

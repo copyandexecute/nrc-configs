@@ -3068,6 +3068,7 @@
   "nrc.multiinstance.join": "Als %s beitreten",
   "nrc.multiinstance.joining": "Verbinde mit %s",
   "nrc.multiinstance.joined": "Verbunden",
+  "nrc.multiinstance.switch_hint": "%s tippen zum Wechseln, halten und scrollen zum Aussuchen",
   "nrc.multiinstance.join_failed": "Verbindung fehlgeschlagen",
   "nrc.multiinstance.disconnected": "%s wurde getrennt"
 }

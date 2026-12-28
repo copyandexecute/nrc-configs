@@ -3068,6 +3068,7 @@
   "nrc.multiinstance.join": "%s के रूप में जुड़ें",
   "nrc.multiinstance.joining": "%s से कनेक्ट हो रहा है",
   "nrc.multiinstance.joined": "कनेक्ट हो गया",
+  "nrc.multiinstance.switch_hint": "बदलने के लिए %s दबाएँ, चुनने के लिए दबाए रखें और स्क्रॉल करें",
   "nrc.multiinstance.join_failed": "कनेक्ट नहीं हो सका",
   "nrc.multiinstance.disconnected": "%s डिस्कनेक्ट हो गया"
 }

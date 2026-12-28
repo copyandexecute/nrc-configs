@@ -3068,6 +3068,7 @@
   "nrc.multiinstance.join": "Entrar como %s",
   "nrc.multiinstance.joining": "Conectando a %s",
   "nrc.multiinstance.joined": "Conectada",
+  "nrc.multiinstance.switch_hint": "Toque em %s para trocar, segure e role para escolher",
   "nrc.multiinstance.join_failed": "Não foi possível conectar",
   "nrc.multiinstance.disconnected": "%s foi desconectado"
 }

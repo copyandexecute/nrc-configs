@@ -3068,6 +3068,7 @@
   "nrc.multiinstance.join": "%s olarak katıl",
   "nrc.multiinstance.joining": "%s sunucusuna bağlanılıyor",
   "nrc.multiinstance.joined": "Bağlandı",
+  "nrc.multiinstance.switch_hint": "Geçmek için %s tuşuna bas, seçmek için basılı tut ve kaydır",
   "nrc.multiinstance.join_failed": "Bağlanılamadı",
   "nrc.multiinstance.disconnected": "%s bağlantısı kesildi"
 }

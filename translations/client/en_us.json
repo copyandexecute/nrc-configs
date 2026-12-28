@@ -3068,6 +3068,7 @@
   "nrc.multiinstance.join": "Join as %s",
   "nrc.multiinstance.joining": "Connecting to %s",
   "nrc.multiinstance.joined": "Connected",
+  "nrc.multiinstance.switch_hint": "Tap %s to switch, hold and scroll to choose",
   "nrc.multiinstance.join_failed": "Could not connect",
   "nrc.multiinstance.disconnected": "%s disconnected"
 }

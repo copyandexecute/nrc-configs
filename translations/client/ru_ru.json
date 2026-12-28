@@ -3068,6 +3068,7 @@
   "nrc.multiinstance.join": "Войти как %s",
   "nrc.multiinstance.joining": "Подключение к %s",
   "nrc.multiinstance.joined": "Подключено",
+  "nrc.multiinstance.switch_hint": "Нажми %s для переключения, удерживай и крути колесо для выбора",
   "nrc.multiinstance.join_failed": "Не удалось подключиться",
   "nrc.multiinstance.disconnected": "%s: отключено"
 }

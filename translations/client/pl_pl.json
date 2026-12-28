@@ -3068,6 +3068,7 @@
   "nrc.multiinstance.join": "Dołącz jako %s",
   "nrc.multiinstance.joining": "Łączenie z %s",
   "nrc.multiinstance.joined": "Połączono",
+  "nrc.multiinstance.switch_hint": "Naciśnij %s, aby przełączyć, przytrzymaj i przewijaj, aby wybrać",
   "nrc.multiinstance.join_failed": "Nie udało się połączyć",
   "nrc.multiinstance.disconnected": "Rozłączono: %s"
 }
