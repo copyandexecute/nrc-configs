@@ -3068,6 +3068,7 @@
   "nrc.multiinstance.account": "Konto",
   "nrc.multiinstance.account_ready": "Klar",
   "nrc.multiinstance.account_in_use": "Spiller allerede",
+  "nrc.multiinstance.same_server": "Allerede på denne serveren",
   "nrc.multiinstance.new_account": "Ny konto",
   "nrc.multiinstance.no_free_account": "Ingen ledig konto",
   "nrc.multiinstance.join": "Bli med som %s",

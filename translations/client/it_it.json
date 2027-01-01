@@ -3068,6 +3068,7 @@
   "nrc.multiinstance.account": "Account",
   "nrc.multiinstance.account_ready": "Pronto",
   "nrc.multiinstance.account_in_use": "Sta già giocando",
+  "nrc.multiinstance.same_server": "Già su questo server",
   "nrc.multiinstance.new_account": "Nuovo account",
   "nrc.multiinstance.no_free_account": "Nessun account libero",
   "nrc.multiinstance.join": "Entra come %s",

@@ -3068,6 +3068,7 @@
   "nrc.multiinstance.account": "Hesap",
   "nrc.multiinstance.account_ready": "Hazır",
   "nrc.multiinstance.account_in_use": "Zaten oynuyor",
+  "nrc.multiinstance.same_server": "Zaten bu sunucuda",
   "nrc.multiinstance.new_account": "Yeni hesap",
   "nrc.multiinstance.no_free_account": "Boşta hesap yok",
   "nrc.multiinstance.join": "%s olarak katıl",

@@ -3068,6 +3068,7 @@
   "nrc.multiinstance.account": "खाता",
   "nrc.multiinstance.account_ready": "तैयार",
   "nrc.multiinstance.account_in_use": "पहले से खेल रहा है",
+  "nrc.multiinstance.same_server": "पहले से इस सर्वर पर है",
   "nrc.multiinstance.new_account": "नया खाता",
   "nrc.multiinstance.no_free_account": "कोई खाता खाली नहीं",
   "nrc.multiinstance.join": "%s के रूप में जुड़ें",
