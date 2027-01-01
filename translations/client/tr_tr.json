@@ -3063,7 +3063,7 @@
   "nrc.multiinstance.worlds": "Dünyalar",
   "nrc.multiinstance.no_worlds": "Dünya bulunamadı",
   "nrc.multiinstance.one_world": "Aynı anda yalnızca bir dünya",
-  "nrc.multiinstance.singleplayer_first": "Önce tek oyunculuda aç",
+  "nrc.multiinstance.other_version": "Başka bir sürümden",
   "nrc.multiinstance.unreachable": "Yanıt yok",
   "nrc.multiinstance.account": "Hesap",
   "nrc.multiinstance.account_ready": "Hazır",

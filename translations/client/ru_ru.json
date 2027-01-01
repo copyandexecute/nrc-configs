@@ -3063,7 +3063,7 @@
   "nrc.multiinstance.worlds": "Миры",
   "nrc.multiinstance.no_worlds": "Миры не найдены",
   "nrc.multiinstance.one_world": "Только один мир одновременно",
-  "nrc.multiinstance.singleplayer_first": "Сначала откройте в одиночной игре",
+  "nrc.multiinstance.other_version": "Из другой версии",
   "nrc.multiinstance.unreachable": "Нет ответа",
   "nrc.multiinstance.account": "Аккаунт",
   "nrc.multiinstance.account_ready": "Готов",

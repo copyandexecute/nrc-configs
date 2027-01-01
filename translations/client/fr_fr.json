@@ -3063,7 +3063,7 @@
   "nrc.multiinstance.worlds": "Mondes",
   "nrc.multiinstance.no_worlds": "Aucun monde trouvé",
   "nrc.multiinstance.one_world": "Un seul monde à la fois",
-  "nrc.multiinstance.singleplayer_first": "À ouvrir d'abord en solo",
+  "nrc.multiinstance.other_version": "D'une autre version",
   "nrc.multiinstance.unreachable": "Pas de réponse",
   "nrc.multiinstance.account": "Compte",
   "nrc.multiinstance.account_ready": "Prêt",
