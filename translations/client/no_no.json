@@ -3063,6 +3063,7 @@
   "nrc.multiinstance.worlds": "Verdener",
   "nrc.multiinstance.no_worlds": "Fant ingen verdener",
   "nrc.multiinstance.one_world": "Bare én verden om gangen",
+  "nrc.multiinstance.singleplayer_first": "Åpne den i enspiller først",
   "nrc.multiinstance.unreachable": "Ingen svar",
   "nrc.multiinstance.account": "Konto",
   "nrc.multiinstance.account_ready": "Klar",

@@ -3063,6 +3063,7 @@
   "nrc.multiinstance.worlds": "Mondi",
   "nrc.multiinstance.no_worlds": "Nessun mondo trovato",
   "nrc.multiinstance.one_world": "Solo un mondo alla volta",
+  "nrc.multiinstance.singleplayer_first": "Aprilo prima in giocatore singolo",
   "nrc.multiinstance.unreachable": "Nessuna risposta",
   "nrc.multiinstance.account": "Account",
   "nrc.multiinstance.account_ready": "Pronto",
